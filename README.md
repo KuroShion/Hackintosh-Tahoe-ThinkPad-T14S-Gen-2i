@@ -53,7 +53,7 @@ OpenCore EFI, custom ACPI tables, and post-install utilities for running **macOS
 - **Apple FairPlay DRM:** Apple TV+ and Safari 4K Netflix do not work on Intel iGPU-only Hackintoshes (use Chrome, Brave, or Firefox for streaming).
 - **Sidecar / Universal Control over Wi-Fi:** Not confirmed on `ForbiddenItlwm` (Sidecar over USB works).
 - **USB4 Internal DP Tunneling & Daisy Chains:** Not implemented in `OpenUSB4` yet (standard USB-C DP Alt Mode and single-hop 40 Gb/s TB4 devices work).
-- - *iPhone Mirroring Function:** Not implemented and unable to fix due to missing Mac Security Cip.
+- **iPhone Mirroring Function:** Not implemented and unable to fix due to missing Mac Security Cip.
 
 ---
 
