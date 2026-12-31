@@ -25,7 +25,7 @@ OpenCore EFI, custom ACPI tables, and post-install utilities for running **macOS
 | Keyboard & TrackPoint | PS/2 (`LEN0071`, `LEN0307`) |
 | Camera | AzureWave Integrated RGB+IR UVC Camera (`13D3:5271` on `HS04`) |
 | Fingerprint Reader | Synaptics UWP WBDI Match-on-Chip (`06CB:00F9` on `HS03`) |
-| Storage | NVMe PCIe SSD |
+| Storage | NVMe PCIe SSD (Fanxiang S500 Pro 512GB) |
 | WWAN | Quectel EM120R-GL LTE (`1EAC:1001`) — disabled under macOS via ACPI |
 
 ---
