@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="ThinkPad T14s Gen 2i — macOS Tahoe 26 OpenCore EFI" width="100%">
+</p>
+
 # ThinkPad T14s Gen 2 (Intel) — OpenCore EFI for macOS Tahoe 26
 
 **Author:** Kuro Shion  
