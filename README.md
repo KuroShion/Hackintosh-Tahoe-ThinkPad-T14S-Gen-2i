@@ -29,7 +29,7 @@ OpenCore EFI, custom ACPI tables, and post-install utilities for running **macOS
 | Keyboard & TrackPoint | PS/2 (`LEN0071`, `LEN0307`) |
 | Camera | AzureWave Integrated RGB+IR UVC Camera (`13D3:5271` on `HS04`) |
 | Fingerprint Reader | Synaptics UWP WBDI Match-on-Chip (`06CB:00F9` on `HS03`) |
-| Storage | NVMe PCIe SSD |
+| Storage | NVMe PCIe SSD (Fanxiang S500 Pro 512GB) |
 | WWAN | Quectel EM120R-GL LTE (`1EAC:1001`) — disabled under macOS via ACPI |
 
 ---
@@ -57,6 +57,7 @@ OpenCore EFI, custom ACPI tables, and post-install utilities for running **macOS
 - **Apple FairPlay DRM:** Apple TV+ and Safari 4K Netflix do not work on Intel iGPU-only Hackintoshes (use Chrome, Brave, or Firefox for streaming).
 - **Sidecar / Universal Control over Wi-Fi:** Not confirmed on `ForbiddenItlwm` (Sidecar over USB works).
 - **USB4 Internal DP Tunneling & Daisy Chains:** Not implemented in `OpenUSB4` yet (standard USB-C DP Alt Mode and single-hop 40 Gb/s TB4 devices work).
+- **iPhone Mirroring Function:** Not implemented and unable to fix due to missing Mac Security Cip.
 
 ---
 
